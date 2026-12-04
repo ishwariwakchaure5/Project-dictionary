@@ -289,4 +289,4 @@ GitHub: https://github.com/ishwariwakchaure5
 
 # 📜 License
 
-This project is for educational purposes.
+Released under the [MIT License](LICENSE).
